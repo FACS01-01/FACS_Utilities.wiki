@@ -16,4 +16,4 @@ If the `Skinned Mesh Renderer` has a modified `Bound`, this tool can restore/cal
 ## Extra tips and notes
 
 - You can select `Prefabs` or unpacked `GameObjects`, from a `Scene` or Project folder.
-- The tool provides 2 types of visualizations so you can locate the meshes more easily: _List View_ and _Hierarchy View_.
+- The tool provides 2 types of visualizations so you can locate the meshes more easily: [_List View_](https://github.com/FACS01-01/FACS_Utilities/wiki/Smaller-Helper-Tools#list-view) and [_Hierarchy View_](https://github.com/FACS01-01/FACS_Utilities/wiki/Smaller-Helper-Tools#hierarchy-view).
