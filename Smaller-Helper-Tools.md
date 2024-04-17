@@ -1,7 +1,7 @@
 # Missing Script Editor
 
 - Lets you see the data inside missing scripts (`MonoBehaviours` and `ScriptableObjects`).
-- Can be used together with **Fix Scripts** to repair them, if the source script ID hasn't been lost.
+- Can be used together with [Fix Scripts](https://github.com/FACS01-01/FACS_Utilities/wiki/Fix-Scripts) to repair them, if the source script ID hasn't been lost.
 
 ---
 
