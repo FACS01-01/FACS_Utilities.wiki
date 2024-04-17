@@ -39,7 +39,7 @@ AssetRipper doesn't support theft of content from other creators, especially on 
 
 ## Steps
 
-1. Get your Bundle file, from your VRChat Cache of from any other means.
+1. Get your Bundle file, from your VRChat Cache or from any other means.
 2. Using AssetRipper, select your Bundle file and Export All Files. Select an new/empty folder for the export destination; AssetRipper will delete all files from the folder if it wasn't empty.
 3. Navigate to the destination folder, then go into the "ExportedProject" folder, and you will find the "Assets" folder. The "Assets" folder and its content are the only relevant files from the rip, all other folders can be deleted. You can rename the "Assets" folder to whatever you want.
 4. Inside "Assets" you will find the folders "Scripts" and "Shader". Rename them to ".Scripts" and ".Shader", to avoid script compilation errors in Unity, and for later using **Easy Shader Reassign** and **Fix Scripts**.
