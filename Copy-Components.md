@@ -27,4 +27,4 @@ The tool copies data from the Component's `Serialized Fields`, permanent data th
 - Careful while copying `Components` with "implicit dependencies". With this I mean Components that require other `Components`/`GameObjects` to work, that are not explicitly saved in any of the `Component`'s fields. _Select Component Dependencies_ would not detect them, so you will have to select them manually.
   - An example would be Dynamic Bones, depending on the chain of `GameObjects` under its root `Transform`.
   - Another example is `Particle System` component, that depends on a `Particle System Renderer` component located in the same `GameObject`.
-- The tool provides 2 types of visualizations so you can locate the `Components` to copy more easily: _List View_ and _Hierarchy View_.
+- The tool provides 2 types of visualizations so you can locate the `Components` to copy more easily: [_List View_](https://github.com/FACS01-01/FACS_Utilities/wiki/Smaller-Helper-Tools#list-view) and [_Hierarchy View_](https://github.com/FACS01-01/FACS_Utilities/wiki/Smaller-Helper-Tools#hierarchy-view).
