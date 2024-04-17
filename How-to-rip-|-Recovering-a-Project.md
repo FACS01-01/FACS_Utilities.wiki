@@ -43,7 +43,9 @@ AssetRipper doesn't support theft of content from other creators, especially on 
 2. Using AssetRipper, select your Bundle file and Export All Files. Select an new/empty folder for the export destination; AssetRipper will delete all files from the folder if it wasn't empty.
 3. Navigate to the destination folder, then go into the "ExportedProject" folder, and you will find the "Assets" folder. The "Assets" folder and its content are the only relevant files from the rip, all other folders can be deleted. You can rename the "Assets" folder to whatever you want.
 4. Inside "Assets" you will find the folders "Scripts" and "Shader". Rename them to ".Scripts" and ".Shader", to avoid script compilation errors in Unity, and for later using **Easy Shader Reassign** and **Fix Scripts**.
-* (The program [A.R.C](https://github.com/Dean2k/SARS) can help you with all previous steps)
+
+   \* (The program [A.R.C](https://github.com/Dean2k/SARS) can help you with all previous steps)
+
 5. Create a new Unity Project, or reuse an existing one, with the VRChat SDK already installed (plus any other required scripts).
 6. Look into the ".Shader" folder to know what shaders the Bundle used, and try to find and import the same ones from their original sources.
 7. Import (drag and drop) the "Assets" folder into the Project.
