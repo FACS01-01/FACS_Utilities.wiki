@@ -1,6 +1,6 @@
 Helps you copy `Components` from a `GameObject` and all its children, to another `GameObject`.
 
-There are no hardcoded `Components` in this tool, meaning you will be able to copy any built-in and custom script (MonoBehaviours) `Components` you need.
+There are no hardcoded `Components` in this tool, meaning you will be able to copy any built-in and custom script `Component` (`MonoBehaviour`) you need.
 
 The tool copies data from the Component's `Serialized Fields`, permanent data that is stored in your Project assets and loaded back when the asset is used. It doesn't copy temporary data managed by the `Component`, though in the mayority of cases this won't cause problems.
 
