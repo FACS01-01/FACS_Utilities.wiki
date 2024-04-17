@@ -31,7 +31,7 @@ Provides 2 types of visualizations for groups of `Components`: _List View_ and _
 
 - `Components` are grouped by Type.
 - You can easily select _All_ or _None_ `Components` from a given Type, with the labeled buttons to the right.
-- The buttons _Hide_ and _Show_ are for hiding or showing a `Component` Type from _Hierarchy View_. The fewer `Components` displayed, the easier it is to navigate the hierarchy.
+- The buttons _Hide_ and _Show_ are for hiding or showing a `Component` Type on _Hierarchy View_. The fewer `Components` displayed, the easier it is to navigate the hierarchy.
 
 ## Hierarchy View
 
