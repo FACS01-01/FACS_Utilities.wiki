@@ -1,4 +1,4 @@
-Tries to fix `Animation Clips` that were incorrectly **ripped**.
+Tries to fix `Animation Clips` that were incorrectly [ripped](https://github.com/FACS01-01/FACS_Utilities/wiki/How-to-rip-%7C-Recovering-a-Project#assetripper).
 
 Incorrect animation rips can happen when:
 - `Animation Clips` and/or `Animator Controllers` are attached to custom scripts or `Components` that the ripping program doesn't account for.
