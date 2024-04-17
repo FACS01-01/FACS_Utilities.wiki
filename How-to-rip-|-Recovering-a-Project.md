@@ -58,6 +58,6 @@ AssetRipper doesn't support theft of content from other creators, especially on 
     2. If fixing a World, use it on every root GameObject from the world's Scene.
 11. If you lost a Component (the things attached to GameObjects), or somehow it wasn't correctly ripped, you can use [Copy Components](https://github.com/FACS01-01/FACS_Utilities/wiki/Copy-Components) to copy it from the Bundle.
     1. The Bundle can be loaded into the Editor with [FACS Load Bundle](https://github.com/FACS01-01/FACS_Utilities/wiki/FACS-Load-Bundle).
-    2. **Copy Components** can copy all "numeric" properties in a Component, but it can't copy asset references (like Materials, Meshes, Textures, etc), because assets from Bundle don't really exist in your Project, and as soon as the Bundle is unloaded those asset references get lost.
+    2. **Copy Components** can copy all "numeric" and "text" properties in a Component, but it can't copy asset references (like Materials, Meshes, Textures, etc), because assets from Bundle don't really exist in your Project, and as soon as the Bundle is unloaded those asset references get lost.
        - An exception to this are Unity Default Resources.
 12. Use [Fix Animations](https://github.com/FACS01-01/FACS_Utilities/wiki/Fix-Animations) to repair ripped Animation Clips.
