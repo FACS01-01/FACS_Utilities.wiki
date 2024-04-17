@@ -4,7 +4,7 @@ Helps you group and replace multiple `Shaders` on multiple `Materials` at once.
 
 1. Open its window from the menu `FACS Utils/Shader+Material/Easy Shader Reassign`.
 2. Put the folder containing your `Materials` in the object selector.
-   - If you are repairing a **ripped** project, select the ripped "Material" folder.
+   - If you are repairing a [ripped](https://github.com/FACS01-01/FACS_Utilities/wiki/How-to-rip-%7C-Recovering-a-Project#assetripper) project, select the ripped "Material" folder.
 3. Look for the `Shader` you want to replace, and select a new one with its dropdown menu. You can prepare multiple `Shaders` to reassign at once.
 4. When ready, press the _Apply Shaders!_ button.
 
