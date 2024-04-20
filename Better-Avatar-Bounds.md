@@ -2,7 +2,7 @@ Resizes the `Bounds` of `Skinned Mesh Renderers`, to a bigger/_Looser_ size, or 
 
 Can solve issues with clothes/meshes disappearing when viewed from certain angles (angles where the mesh's `Bound` ends up off-screen).
 
-If the `Skinned Mesh Renderer` has a modified `Bound`, this tool can restore/calculate its original size, not needing the original `FBX` to do so. (Very proud of this one, a lot of math and iterations went into discovering this by myself).
+If the `Skinned Mesh Renderer` has a modified `Bound`, this tool can restore/calculate its original size, not needing the original `FBX` or being on T-Pose to do so. (Very proud of this one, a lot of math and iterations went into discovering this by myself).
 
 ## How to use
 
