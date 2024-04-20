@@ -16,6 +16,6 @@ If the `Skinned Mesh Renderer` has a modified `Bound`, this tool can restore/cal
 ## Extra tips and notes
 
 - You can select `Prefabs` or unpacked `GameObjects`, from a `Scene` or Project folder.
-- The tool skips `Skinned Mesh Renderers` inside "Armature" (`GameObject` containing the avatar's skeleton), because normally those shouldn't have the "mesh disappearing" issue, due to not using the avatar's "Hips" as their Root Bone. If you want to edit those too, select another more inner `GameObject` for the object selector, different to the avatar's root, for example the "Armature" `GameObject` itself.
+- The tool skips `Skinned Mesh Renderers` inside "Armature" (`GameObject` containing the avatar's skeleton), because normally those shouldn't have the "mesh disappearing" issue, due to not using the avatar's "Hips" as their **Root Bone**. If you want to edit those too, select another more inner `GameObject` for the object selector, different to the avatar's root, for example the "Armature" `GameObject` itself.
 - While running _Loose Bounds_, the tool groups the selected `Skinned Mesh Renderers` by their **Root Bones**, to generate more appropriate `Bounds` for each group.
 - The tool provides 2 types of visualizations so you can locate the meshes more easily: [_List View_](https://github.com/FACS01-01/FACS_Utilities/wiki/Smaller-Helper-Tools#list-view) and [_Hierarchy View_](https://github.com/FACS01-01/FACS_Utilities/wiki/Smaller-Helper-Tools#hierarchy-view).
