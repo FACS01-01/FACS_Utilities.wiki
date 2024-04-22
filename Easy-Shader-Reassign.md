@@ -14,3 +14,4 @@ Helps you group and replace multiple `Shaders` on multiple `Materials` at once.
 - You have the option to enable or disable _Register Undo_. You can Undo the reassign if enabled, but the more reassigned `Materials`, the longer it will take to process them.
 - To assign one new `Shader` to multiple `Shaders`, use the _Group Shaders_ text field.
 - If you don't want to reassign a `Material` from its `Shader`, uncheck its checkbox.
+- You can click a `Material` to select and highlight it in the Project folders.
