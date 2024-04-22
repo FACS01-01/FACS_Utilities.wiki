@@ -11,6 +11,6 @@ Helps you group and replace multiple `Shaders` on multiple `Materials` at once.
 ## Extra tips and notes
 
 - On the Shader list, `Shaders` with their name in orange means they are working, and `Shaders` with their name in cyan means they are broken or missing.
-- You have the option to enable of disable _Register Undo_. You can Undo the reassign if enabled, but the more reassigned `Materials`, the longer it will take to process them.
+- You have the option to enable or disable _Register Undo_. You can Undo the reassign if enabled, but the more reassigned `Materials`, the longer it will take to process them.
 - To assign one new `Shader` to multiple `Shaders`, use the _Group Shaders_ text field.
 - If you don't want to reassign a `Material` from its `Shader`, uncheck its checkbox.
