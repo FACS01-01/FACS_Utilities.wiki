@@ -17,10 +17,23 @@ Install it on your Unity Project through **Window/Package Manager**.
 
 This Blender Addon is for importing FBX's into Blender with some extra post processing. It is a paid addon.
 
-Install it on your Blender though **Edit/Preferences... > Add-ons**.
+Install it on your Blender through **Edit/Preferences... > Add-ons**.
 
 <p align="middle">
   <img src="https://github.com/FACS01-01/FACS_Utilities/assets/75183551/5a054119-add9-407d-a249-9813807377f1" height="400" title="Blender Preferences Menu" />
   <img src="https://github.com/FACS01-01/FACS_Utilities/assets/75183551/3b03ef7b-458d-4a4b-ac55-bb560c8a02f7" height="400" title="Blender Addons Window" /> 
+</p>
+
+## Steps
+
+0. Make a duplicate of the avatar with just Skinned Mesh Renderers (SMRs, aka the meshes) and Transforms (aka the bones) for generating the FBX (less cleanup later in Blender).
+
+   To do this you can use [Copy Components](https://github.com/FACS01-01/FACS_Utilities/wiki/Copy-Components). Select all SMRs (and deselect the ones you don’t want to include, like props), then use **Select Component Dependencies** to select all Transforms used by the SMRs, and as Copy To use an empty GameObject.
+
+<p align="middle">
+  <img src="https://github.com/FACS01-01/FACS_Utilities/assets/75183551/cc1f8d35-893b-4920-a84d-21cba9b8bd07" height="400" title="Copy Components Menu" />
+</p>
+<p align="middle">
+  <img src="https://github.com/FACS01-01/FACS_Utilities/assets/75183551/21220f80-4aea-4e0f-bd2f-46befd3f2035" height="400" title="Copied Avatar" />
 </p>
 
