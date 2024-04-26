@@ -37,3 +37,12 @@ Install it on your Blender through **Edit/Preferences... > Add-ons**.
   <img src="https://github.com/FACS01-01/FACS_Utilities/assets/75183551/21220f80-4aea-4e0f-bd2f-46befd3f2035" height="400" title="Copied Avatar" />
 </p>
 
+<dl><dd><dl><dd>
+You may find that the avatar has multiple "Armatures", in other words multiple <b>skeletons</b> in charge of moving different groups of SMRs. You should separate any extra skeletons (and their respective SMRs) from the main one.
+</dd></dl></dd></dl>
+
+<p align="middle">
+  <img src="https://github.com/FACS01-01/FACS_Utilities/assets/75183551/80377971-884f-472e-a5c7-7957a77a9ba6" height="400" title="Cleaner Armature" />
+</p>
+
+
