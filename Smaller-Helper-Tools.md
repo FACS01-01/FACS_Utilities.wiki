@@ -7,7 +7,7 @@
 
 # Extra Asset Context Menus
 
-Right click the selected asset's header in the **Inspector Tab**, to get a menu with extra tools.
+Right-click the selected asset's header in the **Inspector Tab**, to get a menu with extra tools.
 
 ## For Animator Controllers
 
