@@ -13,7 +13,7 @@ Install it on your Unity Project through **Window/Package Manager**.
   <img src="https://github.com/FACS01-01/FACS_Utilities/assets/75183551/6d533a44-4cd3-44ff-b43a-8165850b6edf" height="400" title="Unity Package Manager Window" /> 
 </p>
 
-### - Beter FBX Importer & Exporter
+### - Better FBX Importer & Exporter
 
 This Blender Addon is for importing FBX's into Blender with some extra post processing. It is a paid addon.
 
@@ -61,7 +61,7 @@ You may find that the avatar has multiple "Armatures", in other words multiple <
 
 3. Clean up the model, removing unnecessary Empty objects (![empty](https://github.com/FACS01-01/FACS_Utilities/assets/75183551/f893f127-b783-42af-914f-0acc66da0e56)). If your FBX was well cleaned on generation, you should only need to remove one from the model's root.
 
-   On each child object inside an Empty (only Armature in this case), set its Rotation to (1,0,0,0) and Scale to (1,1,1), then select the Empty and delete it.
+   On each child object inside an Empty (only Armature in this case), set its Rotation to `[1,0,0,0]` and Scale to `[1,1,1]`, then select the Empty and delete it.
 
 <p align="middle">
   <img src="https://github.com/FACS01-01/FACS_Utilities/assets/75183551/964aa8fd-6bc8-4d70-ade6-8949d196f791" height="400" title="Removing Empties" />
