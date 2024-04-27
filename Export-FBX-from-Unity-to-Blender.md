@@ -1,4 +1,4 @@
-Quick guide on how to generate an FBX file from a character/avatar, and import it on Blender.
+Guide on how to generate an FBX file from an avatar/model, and import it on Blender.
 
 ## Required tools
 
