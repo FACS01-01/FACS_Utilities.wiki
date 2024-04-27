@@ -30,3 +30,4 @@ Welcome to the **FACS Utilities** wiki!
 ## Others
 
 - [How to rip | Recovering a Project](https://github.com/FACS01-01/FACS_Utilities/wiki/How-to-rip-%7C-Recovering-a-Project)
+- [Export FBX from Unity to Blender](https://github.com/FACS01-01/FACS_Utilities/wiki/Export-FBX-from-Unity-to-Blender)
