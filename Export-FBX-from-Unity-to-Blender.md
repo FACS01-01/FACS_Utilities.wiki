@@ -70,3 +70,19 @@ You may find that the avatar has multiple "Armatures", in other words multiple <
 <dl><dd><dl><dd>
 Now you can keep editing the model as needed, and at the end export it from Blender to get your finalized FBX!
 </dd></dl></dd></dl>
+
+## Notes
+
+- In Unity, if you don't remove empty GameObjects (GameObjects/Transforms that aren't part of the skeleton/Armature, or aren't used as bones for any Skinned Mesh Renderer) from the model's hierarchy when you generate the first FBX, those will become Empties in Blender.
+
+<p align="middle">
+  <img src="https://github.com/FACS01-01/FACS_Utilities/assets/75183551/01fad6cc-569a-4780-8b08-3ba9928c3cd1" height="400" title="Extra Empties in FBX" />
+</p>
+
+- In Unity, if you export an FBX from a hierarchy containing more than one skeleton/Armature, then you'll get more than one Armature in Blender, nested using Empties. The nested Armatures/skeletons will have their bones renamed to not overlap with the main Armature, but that will make them not very useful.
+  Also, if a Skinned Mesh Renderer uses bones from multiple Armatures (like "Top1" in this example), the resulting mesh in Blender may be linked to multiple Armatures too (select the mesh and look in the **Modifiers Tab**).
+  Always try avoid this cases by doing a good cleanup in Unity!
+
+<p align="middle">
+  <img src="https://github.com/FACS01-01/FACS_Utilities/assets/75183551/fce55255-2d0c-4429-b8c1-ce3a7a3c8aca" height="400" title="A mess..." />
+</p>
