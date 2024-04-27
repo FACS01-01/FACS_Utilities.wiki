@@ -80,7 +80,9 @@ Now you can keep editing the model as needed, and at the end export it from Blen
 </p>
 
 - In Unity, if you export an FBX from a hierarchy containing more than one skeleton/Armature, then you'll get more than one Armature in Blender, nested using Empties. The nested Armatures/skeletons will have their bones renamed to not overlap with the main Armature, but that will make them not very useful.
+
   Also, if a Skinned Mesh Renderer uses bones from multiple Armatures (like "Top1" in this example), the resulting mesh in Blender may be linked to multiple Armatures too (select the mesh and look in the **Modifiers Tab**).
+
   Always try avoid this cases by doing a good cleanup in Unity!
 
 <p align="middle">
