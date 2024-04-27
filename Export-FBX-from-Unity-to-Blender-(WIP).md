@@ -59,3 +59,14 @@ You may find that the avatar has multiple "Armatures", in other words multiple <
   <img src="https://github.com/FACS01-01/FACS_Utilities/assets/75183551/b086efd7-f3ce-4b87-8760-d4a68d00c723" height="400" title="Better FBX Importer Window" /> 
 </p>
 
+3. Clean up the model, removing unnecessary Empty objects (![empty](https://github.com/FACS01-01/FACS_Utilities/assets/75183551/f893f127-b783-42af-914f-0acc66da0e56)). If your FBX was well cleaned on generation, you should only need to remove one from the model's root.
+
+   On each child object inside an Empty (only Armature in this case), set its Rotation to (1,0,0,0) and Scale to (1,1,1), then select the Empty and delete it.
+
+<p align="middle">
+  <img src="https://github.com/FACS01-01/FACS_Utilities/assets/75183551/964aa8fd-6bc8-4d70-ade6-8949d196f791" height="400" title="Removing Empties" />
+</p>
+
+<dl><dd><dl><dd>
+Now you can keep editing the model as needed, and at the end export it from Blender to get your finalized FBX!
+</dd></dl></dd></dl>
