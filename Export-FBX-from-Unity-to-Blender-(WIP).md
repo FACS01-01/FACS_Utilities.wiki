@@ -45,4 +45,17 @@ You may find that the avatar has multiple "Armatures", in other words multiple <
   <img src="https://github.com/FACS01-01/FACS_Utilities/assets/75183551/80377971-884f-472e-a5c7-7957a77a9ba6" height="400" title="Cleaner Armature" />
 </p>
 
+1. Right-click the avatar's root (or clothings root, or root for whatever group of Skinned Mesh Renderers you want to export), select _Export To FBX_, and use the following settings. Its recommended to select an _Export Path_ outside of your Unity Project.
+
+<p align="middle">
+  <img src="https://github.com/FACS01-01/FACS_Utilities/assets/75183551/f35b5266-515c-4cf0-b5c6-72b2acdb2722" height="400" title="Export FBX Context Menu" />
+  <img src="https://github.com/FACS01-01/FACS_Utilities/assets/75183551/4e90550e-5d28-458d-9cb6-0d7fc2272460" height="400" title="Export FBX Window" /> 
+</p>
+
+2. In Blender, import the generated FBX as shown next. It will take longer than importing with CATS or default Blender, and if you try to interact with Blender it may appear freezed, just give it time.
+
+<p align="middle">
+  <img src="https://github.com/FACS01-01/FACS_Utilities/assets/75183551/13c37da3-2c01-4684-9ebc-b8a41074eff8" height="400" title="Better FBX Importer Menu" />
+  <img src="https://github.com/FACS01-01/FACS_Utilities/assets/75183551/b086efd7-f3ce-4b87-8760-d4a68d00c723" height="400" title="Better FBX Importer Window" /> 
+</p>
 
