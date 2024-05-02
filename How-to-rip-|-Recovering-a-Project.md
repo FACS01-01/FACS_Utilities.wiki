@@ -49,7 +49,7 @@ AssetRipper doesn't support theft of content from other creators, especially on 
 5. Create a new Unity Project, or reuse an existing one, with the VRChat SDK already installed (plus any other required scripts).
 6. Look into the ".Shader" folder to know what shaders the Bundle used, and try to find and import the same ones from their original sources.
 7. Import (drag and drop) the "Assets" folder into the Project.
-8. Use [Easy Shader Reassign](https://github.com/FACS01-01/FACS_Utilities/wiki/Easy-Shader-Reassign) to reassign the missing shaders from the ripped Materials to the original ones. When you are done, you can delete the ".Shader" folder from the Project (Unity won't show this hidden folder, so you'll have to use a **File Explorer**).
+8. Use [Easy Shader Reassign](https://github.com/FACS01-01/FACS_Utilities/wiki/Easy-Shader-Reassign) to reassign the missing shaders on the ripped Materials to the original ones. When you are done, you can delete the ".Shader" folder from the Project (Unity won't show this hidden folder, so you'll have to use a **File Explorer**).
 9. Use [Fix Scripts](https://github.com/FACS01-01/FACS_Utilities/wiki/Fix-Scripts) on Automatic Mode, and select the "Assets" folder as _Target Folder_.
    1. If all scripts were correctly fixed, skip steps 10 and 11.
    2. If some scripts weren't fixed, try find and import their original Packages, and run **Fix Scripts** again.
@@ -57,7 +57,7 @@ AssetRipper doesn't support theft of content from other creators, especially on 
     1. If fixing an Avatar, use it on the avatar's Prefab.
     2. If fixing a World, use it on every root GameObject from the world's Scene.
 11. If you lost a Component (the things attached to GameObjects), or somehow it wasn't correctly ripped, you can use [Copy Components](https://github.com/FACS01-01/FACS_Utilities/wiki/Copy-Components) to copy it from the Bundle.
-    1. The Bundle can be loaded into the Editor with [FACS Load Bundle](https://github.com/FACS01-01/FACS_Utilities/wiki/FACS-Load-Bundle).
-    2. **Copy Components** can copy all "numeric" and "text" properties in a Component, but it can't copy asset references (like Materials, Meshes, Textures, etc), because assets from Bundle don't really exist in your Project, and as soon as the Bundle is unloaded those asset references get lost.
+    1. The Bundle can be loaded into the Editor using [FACS Load Bundle](https://github.com/FACS01-01/FACS_Utilities/wiki/FACS-Load-Bundle).
+    2. **Copy Components** can copy all "numeric" and "text" properties in a Component, but it can't copy asset references (like Materials, Meshes, Textures, etc), because assets from Bundle don't really exist in your Project, and as soon as the Bundle is unloaded those asset references would get lost.
        - An exception to this are Unity Default Resources.
 12. Use [Fix Animations](https://github.com/FACS01-01/FACS_Utilities/wiki/Fix-Animations) to repair ripped Animation Clips.
