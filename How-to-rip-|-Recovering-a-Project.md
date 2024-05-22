@@ -61,3 +61,4 @@ AssetRipper doesn't support theft of content from other creators, especially on 
     2. **Copy Components** can copy all "numeric" and "text" properties in a Component, but it can't copy asset references (like Materials, Meshes, Textures, etc), because assets from Bundle don't really exist in your Project, and as soon as the Bundle is unloaded those asset references would get lost.
        - An exception to this are Unity Default Resources.
 12. Use [Fix Animations](https://github.com/FACS01-01/FACS_Utilities/wiki/Fix-Animations) to repair ripped Animation Clips.
+    1. If the project uses assets with "optimization/trimming" features (like Poiyomi Shaders), activate those optimizations before running **Fix Animations**.
