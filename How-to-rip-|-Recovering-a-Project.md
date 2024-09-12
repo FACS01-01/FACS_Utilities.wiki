@@ -41,16 +41,16 @@ AssetRipper doesn't support theft of content from other creators, especially on 
 
 1. Get your Bundle file, from your VRChat Cache or from any other means.
 2. Using AssetRipper, select your Bundle file and Export All Files. Select a new/empty folder for the export destination; AssetRipper will delete all files from the folder if it wasn't empty.
-3. Navigate to the destination folder, then go into the "ExportedProject" folder, and you will find the "Assets" folder. The "Assets" folder and its content are the only relevant files from the rip, all other folders can be deleted. You can rename the "Assets" folder to whatever you want.
+3. Navigate to the destination folder, then go into the "ExportedProject" folder, and you will find the ripped "Assets" folder. That folder and its content are the only relevant files from the rip, all other folders can be deleted. You can rename the ripped "Assets" folder to whatever you want.
 4. Inside "Assets" you will find the folders "Scripts" and "Shader". Rename them to ".Scripts" and ".Shader", to hide them from Unity file system and avoid script compilation errors, and for later using **Easy Shader Reassign** and **Fix Scripts**.
 
    \* (The program [A.R.C](https://github.com/Dean2k/SARS) can help you with all previous steps)
 
 5. Create a new Unity Project, or reuse an existing one, with the VRChat SDK already installed (plus any other required scripts).
 6. Look into the ".Shader" folder to know what shaders the Bundle used, and try to find and import the same ones from their original sources.
-7. Import (drag and drop) the "Assets" folder into the Project.
+7. Import (drag and drop) the ripped "Assets" folder into the Project's Assets folder. If, for example, you choose to rename the ripped "Assets" folder to "My Rip", you should end up with a folder path like "<Unity Project Name>/Assets/My Rip/".
 8. Use [Easy Shader Reassign](https://github.com/FACS01-01/FACS_Utilities/wiki/Easy-Shader-Reassign) to reassign the missing shaders on the ripped Materials to the original ones. When you are done, you can delete the ".Shader" folder from the Project (Unity won't show this hidden folder, so you'll have to use a **File Explorer**).
-9. Use [Fix Scripts](https://github.com/FACS01-01/FACS_Utilities/wiki/Fix-Scripts) on Automatic Mode, and select the "Assets" folder as _Target Folder_.
+9. Use [Fix Scripts](https://github.com/FACS01-01/FACS_Utilities/wiki/Fix-Scripts) on Automatic Mode, and select the ripped "Assets" folder as _Target Folder_.
    1. If all scripts were correctly fixed, skip steps 10 and 11.
    2. If some scripts weren't fixed, try find and import their original Packages, and run **Fix Scripts** again.
 10. Use [Remove Missing Scripts](https://github.com/FACS01-01/FACS_Utilities/wiki/Remove-Missing-Scripts) to remove broken scripts (MonoBehaviours) from GameObjects.
