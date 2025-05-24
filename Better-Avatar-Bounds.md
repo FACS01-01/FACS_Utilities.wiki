@@ -6,7 +6,7 @@ If the `Skinned Mesh Renderer` has a modified `Bound`, this tool can restore/cal
 
 ## How to use
 
-1. Open its window from the menu `FACS Utils/Miscellaneous/Better Avatar Bounds`.
+1. Open its window from the menu `FACS Utils/Avatar Tools/Better Avatar Bounds`.
 2. Put the avatar's root `GameObject` into the object selector and press _Scan!_.
 3. Select the `Skinned Mesh Renderers` you want to edit.
 4.
