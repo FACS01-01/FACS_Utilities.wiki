@@ -2,7 +2,7 @@ Lists all `Animation Clips` in an `Animator Controller` and lets you replace the
 
 An `Animation Clip` can be used in many different layers and states of an `Animator Controller`. This tool will list every one of these paths, and let you do replaces to specific ones.
 
-It takes into consideration the use of `Blend Trees`. If you want to replace different animations in different paths, that involve the same `Blend Tree`, the tool will duplicate the `Blend Tree` asset and do the required replacements on them.
+It takes into consideration the use of `Blend Trees`. If you want to replace different animations in different paths, that involve the same `Blend Tree`, the tool will duplicate the `Blend Tree` asset and do the required replacements in them.
 
 If a replacement requires editing an external `Blend Tree` asset, it will be cloned and added as a sub-asset to the selected `Animator Controller`.
 
@@ -16,4 +16,5 @@ If a replacement requires editing an external `Blend Tree` asset, it will be clo
 
 ## Extra tips and notes
 
-- To the right of each `Animation Clip` you will have a **✓** button to toggle all replaceable paths on and off, and a **↗** button to ping the `Animation Clip` asset in your Project folders.
+- You can toggle all replaceable paths of an `Animation Clip` with the **All**/**None** button to its right.
+- Use the **↗** button to ping the `Animation Clip` asset in your Project folders
