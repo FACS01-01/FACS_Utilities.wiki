@@ -3,7 +3,6 @@ Welcome to the **FACS Utilities** wiki!
 ## Main Tools
 
 - Miscellaneous:
-  - [Better Avatar Bounds](https://github.com/FACS01-01/FACS_Utilities/wiki/Better-Avatar-Bounds)
   - [UPC Importer](https://github.com/FACS01-01/FACS_Utilities/wiki/UPC-Importer-%7C-UnityPackage-Collection-Importer)
 - Animation:
   - [Animation Swap](https://github.com/FACS01-01/FACS_Utilities/wiki/Animation-Swap)
@@ -11,6 +10,8 @@ Welcome to the **FACS Utilities** wiki!
 - Asset Bundle
   - [Bundle Maker](https://github.com/FACS01-01/FACS_Utilities/wiki/Bundle-Maker)
   - [FACS Load Bundle](https://github.com/FACS01-01/FACS_Utilities/wiki/FACS-Load-Bundle)
+- Avatar Tools
+  - [Better Avatar Bounds](https://github.com/FACS01-01/FACS_Utilities/wiki/Better-Avatar-Bounds)
 - Copy
   - [Copy Components](https://github.com/FACS01-01/FACS_Utilities/wiki/Copy-Components)
   - [Copy Mesh Settings](https://github.com/FACS01-01/FACS_Utilities/wiki/Copy-Mesh-Settings)
