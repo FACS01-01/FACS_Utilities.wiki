@@ -3,6 +3,7 @@ Welcome to the **FACS Utilities** wiki!
 ## Main Tools
 
 - Miscellaneous:
+  - [FACS Fast Photo](https://github.com/FACS01-01/FACS_Utilities/wiki/FACS-Fast-Photo)
   - [UPC Importer](https://github.com/FACS01-01/FACS_Utilities/wiki/UPC-Importer-%7C-UnityPackage-Collection-Importer)
 - Animation:
   - [Animation Swap](https://github.com/FACS01-01/FACS_Utilities/wiki/Animation-Swap)
