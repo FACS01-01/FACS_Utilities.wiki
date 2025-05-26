@@ -14,6 +14,8 @@ Welcome to the **FACS Utilities** wiki!
   - [FACS Load Bundle](https://github.com/FACS01-01/FACS_Utilities/wiki/FACS-Load-Bundle)
 - Avatar Tools
   - [Better Avatar Bounds](https://github.com/FACS01-01/FACS_Utilities/wiki/Better-Avatar-Bounds)
+  - [Skinned Mesh Optimizer](https://github.com/FACS01-01/FACS_Utilities/wiki/Skinned-Mesh-Optimizer)
+  - [Optimized Model Import]()
 - Copy
   - [Copy Components](https://github.com/FACS01-01/FACS_Utilities/wiki/Copy-Components)
   - [Copy Mesh Settings](https://github.com/FACS01-01/FACS_Utilities/wiki/Copy-Mesh-Settings)
