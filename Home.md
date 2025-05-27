@@ -15,7 +15,6 @@ Welcome to the **FACS Utilities** wiki!
 - Avatar Tools
   - [Better Avatar Bounds](https://github.com/FACS01-01/FACS_Utilities/wiki/Better-Avatar-Bounds)
   - [Skinned Mesh Optimizer](https://github.com/FACS01-01/FACS_Utilities/wiki/Skinned-Mesh-Optimizer)
-  - [Optimized Model Import]()
 - Copy
   - [Copy Components](https://github.com/FACS01-01/FACS_Utilities/wiki/Copy-Components)
   - [Copy Mesh Settings](https://github.com/FACS01-01/FACS_Utilities/wiki/Copy-Mesh-Settings)
@@ -31,6 +30,7 @@ Welcome to the **FACS Utilities** wiki!
 - [Missing Script Editor](https://github.com/FACS01-01/FACS_Utilities/wiki/Smaller-Helper-Tools#missing-script-editor)
 - [Extra Asset Context Menus](https://github.com/FACS01-01/FACS_Utilities/wiki/Smaller-Helper-Tools#extra-asset-context-menus)
 - [Component Hierarchy](https://github.com/FACS01-01/FACS_Utilities/wiki/Smaller-Helper-Tools#component-hierarchy)
+- [Optimized Model Import](https://github.com/FACS01-01/FACS_Utilities/wiki/Smaller-Helper-Tools#optimized-model-import)
 
 ## Guides
 
