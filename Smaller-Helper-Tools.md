@@ -42,3 +42,17 @@ Provides 2 types of visualizations for groups of `Components`: _List View_ and _
   - If you are holding **Control** while clicking on _All_ or _None_, you will also toggle `Components` from its child/inner `GameObjects`.
 - If you hold **Control** while clicking on a folded/closed `GameObject`, all inner `GameObjects` will also unfold until finding a visible `Component` or a step with multiple `GameObjects`.
 - If you hold **Control** while clicking on a unfolded/open `GameObject`, all inner `GameObjects` will also fold.
+
+---
+
+# Optimized Model Import
+
+This is a `Post Processor` that runs on `Model` assets (FBX, Blender, Maya, etc files) when they are imported into the Project, and removes unneeded _internal bone references_ from meshes and `Skinned Mesh Renderers`.
+
+Unlike **Skinned Mesh Optimizer** that creates new `Prefab` and `Mesh` assets, this tool doesn't create separate files. The optimization stays linked to the `Model` file, and will proparate to derived `Prefab` assets, as well to `Instantiated Prefabs` in `Scene`. If you edit the Model file and cause it to reimport, the optimization is applied again without breaking asset references.
+
+To enable and disable this tool, go to the menu `FACS Utils/Avatar Tools/Optimized Model Import`. Doing so will trigger a _Script Recompilation_.
+
+Models imported while this tool was disabled (or while it was not yet installed in the Project) will not receive this optimization. To fix this, enable the tool, go to the Model asset, right-click it and select _Reimport_.
+
+With the menu `FACS Utils/Avatar Tools/Optimized Model Import/Reimport All` you can reimport all `Model` assets inside the _Assets folder_ at once. Depending on the tool's Enable state, you will apply or remove the _internal bone references_ optimization.
