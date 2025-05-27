@@ -4,7 +4,7 @@ The selected avatar `GameObject`/`Prefab`/`FBX` is cloned into a new `Prefab ass
 
 The tool doesn't delete bones/`GameObjects` from the hierarchy, only removes the dependencies that `Mesh` assets and `Skinned Mesh Renderers` have on some of them.
 
-For applying _internal bone reference_ optimization to every imported `Model asset` (.fbx, .blend, etc) automatically, check **Optimized Model Import**.
+For applying _internal bone reference_ optimization to every imported `Model asset` (.fbx, .blend, etc) automatically, check [Optimized Model Import](https://github.com/FACS01-01/FACS_Utilities/wiki/Smaller-Helper-Tools#optimized-model-import).
 
 ## How to use
 
