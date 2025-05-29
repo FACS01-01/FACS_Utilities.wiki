@@ -49,7 +49,7 @@ Provides 2 types of visualizations for groups of `Components`: _List View_ and _
 
 This is a `Post Processor` that runs on `Model assets` (FBX, Blender, Maya, etc files) when they are imported into the Project, and removes unneeded _internal bone references_ from meshes and `Skinned Mesh Renderers`.
 
-Unlike [Skinned Mesh Optimizer](https://github.com/FACS01-01/FACS_Utilities/wiki/Skinned-Mesh-Optimizer) that creates new `Prefab` and `Mesh` assets, this tool doesn't create separate files. The optimization stays linked to the `Model` file, and will proparate to derived `Prefab` assets, as well to `Instantiated Prefabs` in `Scene`. If you edit the Model file and cause it to reimport, the optimization is applied again without breaking asset references.
+Unlike [Skinned Mesh Optimizer](https://github.com/FACS01-01/FACS_Utilities/wiki/Skinned-Mesh-Optimizer) that creates new `Prefab` and `Mesh` assets, this tool doesn't create separate files. The optimization stays linked to the `Model` file, and will propagate to derived `Prefab` assets, as well to `Instantiated Prefabs` in `Scene`. If you edit the Model file and cause it to reimport, the optimization is applied again without breaking asset references.
 
 To enable and disable this tool, go to the menu `FACS Utils/Avatar Tools/Optimized Model Import`. Doing so will trigger a _Script Recompilation_.
 
