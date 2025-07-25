@@ -48,7 +48,7 @@ AssetRipper doesn't support theft of content from other creators, especially on 
 
 5. Create a new Unity Project, or reuse an existing one, with the VRChat SDK already installed (plus any other required scripts).
 6. Look into the ".Shader" folder to know what shaders the Bundle used, and try to find and import the same ones from their original sources.
-7. Import (drag and drop) the ripped "Assets" folder into the Project's Assets folder. If, for example, you choose to rename the ripped "Assets" folder to "My Rip", you should end up with a folder path like "<Unity Project Name>/Assets/My Rip/".
+7. Import (drag and drop) the ripped "Assets" folder into the Project's Assets folder. If, for example, you choose to rename the ripped "Assets" folder to "My Rip", you should end up with a folder path like "[Unity Project Name]/Assets/My Rip/".
 8. Use [Easy Shader Reassign](https://github.com/FACS01-01/FACS_Utilities/wiki/Easy-Shader-Reassign) to reassign the missing shaders on the ripped Materials to the original ones. When you are done, you can delete the ".Shader" folder from the Project (Unity won't show this hidden folder, so you'll have to use a **File Explorer**).
 9. Use [Fix Scripts](https://github.com/FACS01-01/FACS_Utilities/wiki/Fix-Scripts) on Automatic Mode, and select the ripped "Assets" folder as _Target Folder_.
    1. If all scripts were correctly fixed, skip steps 10 and 11.
