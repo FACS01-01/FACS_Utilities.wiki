@@ -16,6 +16,6 @@ Helps you load `Assets` and `Scenes` from `Asset Bundles`, on Edit and Play Mode
 
 ## Extra tips and notes
 
-- Bundles are kept loaded even when you close the Window.
-- You can change an asset's display name with the pencil button to its right. If you don't change of bundle file (file name, rest of the file path is allowed to change), custom display names will persist when unloading and loading the bundle.
+- Bundles are kept loaded even when you close the Load Bundle Window.
+- You can change an asset's display name with the pencil button to its right. If you don't switch to a different bundle file (different file name, rest of the file path is allowed to change), custom display names will persist when unloading and loading the bundle.
 - If you instantiate a `Prefab` on `Edit Mode`, all its `GameObjects` will come with a special Tag, to ensure they will be deleted on bundle unload, even if you "torn apart"/modify its hierarchy.
